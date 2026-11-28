@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T22:11:18.000Z",
+  "updatedAt": "2026-11-28T23:11:23.539Z",
   "seasonId": "d816f426-48ea-f052-117f-9697a155b319",
   "retador": null,
   "players": [
@@ -19,7 +19,7 @@
       "tdmWins": 158,
       "wins": 198,
       "ok": true,
-      "lastOkAt": "2026-11-28T22:10:16.079Z"
+      "lastOkAt": "2026-11-28T23:10:23.666Z"
     },
     {
       "riotId": "Vi0let#9786",
@@ -37,7 +37,7 @@
       "tdmWins": 122,
       "wins": 130,
       "ok": true,
-      "lastOkAt": "2026-11-28T22:08:19.042Z"
+      "lastOkAt": "2026-11-28T23:08:22.859Z"
     },
     {
       "riotId": "じゃがいも#king",
@@ -55,7 +55,7 @@
       "tdmWins": 118,
       "wins": 120,
       "ok": true,
-      "lastOkAt": "2026-11-28T22:09:18.005Z"
+      "lastOkAt": "2026-11-28T23:09:21.886Z"
     },
     {
       "riotId": "Huguicius#5613",
@@ -73,7 +73,7 @@
       "tdmWins": 29,
       "wins": 119,
       "ok": true,
-      "lastOkAt": "2026-11-28T22:05:12.268Z"
+      "lastOkAt": "2026-11-28T23:05:13.735Z"
     },
     {
       "riotId": "UBT Davstylez#EUW",
@@ -85,13 +85,13 @@
       "desde": "2026-11-13T11:45:32.674Z",
       "baseDm": 46,
       "baseTdm": 1,
-      "newDm": 12,
+      "newDm": 15,
       "newTdm": 17,
-      "dmWins": 58,
+      "dmWins": 61,
       "tdmWins": 18,
-      "wins": 76,
+      "wins": 79,
       "ok": true,
-      "lastOkAt": "2026-11-28T22:06:15.697Z"
+      "lastOkAt": "2026-11-28T23:06:18.824Z"
     },
     {
       "riotId": "Deuve#aot",
@@ -109,7 +109,7 @@
       "tdmWins": 46,
       "wins": 56,
       "ok": true,
-      "lastOkAt": "2026-11-28T22:03:06.011Z"
+      "lastOkAt": "2026-11-28T23:03:06.685Z"
     },
     {
       "riotId": "Miracle22#2206",
@@ -127,7 +127,7 @@
       "tdmWins": 10,
       "wins": 44,
       "ok": true,
-      "lastOkAt": "2026-11-28T22:11:17.995Z"
+      "lastOkAt": "2026-11-28T23:11:23.533Z"
     },
     {
       "riotId": "Meguru Bachira#BLC",
@@ -145,7 +145,7 @@
       "tdmWins": 32,
       "wins": 37,
       "ok": true,
-      "lastOkAt": "2026-11-28T22:08:11.764Z"
+      "lastOkAt": "2026-11-28T23:08:14.491Z"
     },
     {
       "riotId": "Zumito#CHUPO",
@@ -163,7 +163,7 @@
       "tdmWins": 15,
       "wins": 19,
       "ok": true,
-      "lastOkAt": "2026-11-28T22:02:00.321Z"
+      "lastOkAt": "2026-11-28T23:02:00.986Z"
     },
     {
       "riotId": "ﾒmisaﾒ#メエススイ",
@@ -171,7 +171,7 @@
       "tag": "メエススイ",
       "url": "https://tracker.gg/valorant/profile/riot/%EF%BE%92misa%EF%BE%92%23%E3%83%A1%E3%82%A8%E3%82%B9%E3%82%B9%E3%82%A4/overview?platform=pc&playlist=deathmatch&season=d816f426-48ea-f052-117f-9697a155b319",
       "puuid": "f26928de-d1ad-54ea-a8e5-640f70e70314",
-      "avatar": "https://media.valorant-api.com/playercards/c89194bd-4710-b54e-8d6c-60be6274fbb2/smallart.png",
+      "avatar": "https://media.valorant-api.com/playercards/f35491d4-40a6-9988-1d9e-c097b445428a/smallart.png",
       "desde": "2026-11-13T11:28:36.287Z",
       "baseDm": 1,
       "baseTdm": 0,
@@ -181,7 +181,7 @@
       "tdmWins": 16,
       "wins": 17,
       "ok": true,
-      "lastOkAt": "2026-11-28T22:04:07.716Z"
+      "lastOkAt": "2026-11-28T23:04:08.754Z"
     }
   ]
 }
