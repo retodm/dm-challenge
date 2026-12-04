@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T10:10:31.393Z",
+  "updatedAt": "2026-12-04T11:10:51.126Z",
   "seasonId": "d816f426-48ea-f052-117f-9697a155b319",
   "retador": null,
   "players": [
@@ -19,7 +19,7 @@
       "tdmWins": 174,
       "wins": 223,
       "ok": true,
-      "lastOkAt": "2026-12-04T10:09:30.977Z"
+      "lastOkAt": "2026-12-04T11:09:54.752Z"
     },
     {
       "riotId": "Vi0let#9786",
@@ -37,7 +37,7 @@
       "tdmWins": 122,
       "wins": 130,
       "ok": true,
-      "lastOkAt": "2026-12-04T10:08:22.429Z"
+      "lastOkAt": "2026-12-04T11:08:44.906Z"
     },
     {
       "riotId": "Huguicius#5613",
@@ -55,7 +55,7 @@
       "tdmWins": 29,
       "wins": 127,
       "ok": true,
-      "lastOkAt": "2026-12-04T10:05:17.999Z"
+      "lastOkAt": "2026-12-04T11:05:32.114Z"
     },
     {
       "riotId": "じゃがいも#king",
@@ -73,7 +73,7 @@
       "tdmWins": 118,
       "wins": 120,
       "ok": true,
-      "lastOkAt": "2026-12-04T10:08:28.611Z"
+      "lastOkAt": "2026-12-04T11:09:39.103Z"
     },
     {
       "riotId": "UBT Davstylez#EUW",
@@ -91,7 +91,7 @@
       "tdmWins": 18,
       "wins": 86,
       "ok": true,
-      "lastOkAt": "2026-12-04T10:06:18.292Z"
+      "lastOkAt": "2026-12-04T11:06:31.812Z"
     },
     {
       "riotId": "Deuve#aot",
@@ -109,7 +109,25 @@
       "tdmWins": 47,
       "wins": 57,
       "ok": true,
-      "lastOkAt": "2026-12-04T10:03:09.594Z"
+      "lastOkAt": "2026-12-04T11:03:21.322Z"
+    },
+    {
+      "riotId": "Meguru Bachira#BLC",
+      "name": "Meguru Bachira",
+      "tag": "BLC",
+      "url": "https://tracker.gg/valorant/profile/riot/Meguru%20Bachira%23BLC/overview?platform=pc&playlist=deathmatch&season=d816f426-48ea-f052-117f-9697a155b319",
+      "puuid": "94ac4e30-8147-5afe-84e2-ad2a65612526",
+      "avatar": "https://media.valorant-api.com/playercards/f50228df-46b8-c6db-ff48-0a865946c037/smallart.png",
+      "desde": "2026-11-13T12:07:03.038Z",
+      "baseDm": 2,
+      "baseTdm": 16,
+      "newDm": 3,
+      "newTdm": 26,
+      "dmWins": 5,
+      "tdmWins": 42,
+      "wins": 47,
+      "ok": true,
+      "lastOkAt": "2026-12-04T11:07:40.080Z"
     },
     {
       "riotId": "Miracle22#2206",
@@ -127,25 +145,7 @@
       "tdmWins": 10,
       "wins": 46,
       "ok": true,
-      "lastOkAt": "2026-12-04T10:10:31.387Z"
-    },
-    {
-      "riotId": "Meguru Bachira#BLC",
-      "name": "Meguru Bachira",
-      "tag": "BLC",
-      "url": "https://tracker.gg/valorant/profile/riot/Meguru%20Bachira%23BLC/overview?platform=pc&playlist=deathmatch&season=d816f426-48ea-f052-117f-9697a155b319",
-      "puuid": "94ac4e30-8147-5afe-84e2-ad2a65612526",
-      "avatar": "https://media.valorant-api.com/playercards/a68c9de4-4d10-dac5-a329-cbaf3141c44c/smallart.png",
-      "desde": "2026-11-13T12:07:03.038Z",
-      "baseDm": 2,
-      "baseTdm": 16,
-      "newDm": 3,
-      "newTdm": 25,
-      "dmWins": 5,
-      "tdmWins": 41,
-      "wins": 46,
-      "ok": true,
-      "lastOkAt": "2026-12-04T10:07:21.517Z"
+      "lastOkAt": "2026-12-04T11:10:51.121Z"
     },
     {
       "riotId": "Zumito#CHUPO",
@@ -163,7 +163,7 @@
       "tdmWins": 16,
       "wins": 20,
       "ok": true,
-      "lastOkAt": "2026-12-04T10:02:04.996Z"
+      "lastOkAt": "2026-12-04T11:02:12.485Z"
     },
     {
       "riotId": "ﾒmisaﾒ#メエススイ",
@@ -181,7 +181,7 @@
       "tdmWins": 19,
       "wins": 20,
       "ok": true,
-      "lastOkAt": "2026-12-04T10:04:12.325Z"
+      "lastOkAt": "2026-12-04T11:04:25.085Z"
     }
   ]
 }
