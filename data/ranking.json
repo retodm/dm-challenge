@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T16:09:20.738Z",
+  "updatedAt": "2026-12-12T17:09:31.829Z",
   "seasonId": "d816f426-48ea-f052-117f-9697a155b319",
   "retador": null,
   "players": [
@@ -19,7 +19,7 @@
       "tdmWins": 199,
       "wins": 251,
       "ok": true,
-      "lastOkAt": "2026-12-12T16:08:28.648Z"
+      "lastOkAt": "2026-12-12T17:08:33.807Z"
     },
     {
       "riotId": "Huguicius#5613",
@@ -37,7 +37,7 @@
       "tdmWins": 32,
       "wins": 156,
       "ok": true,
-      "lastOkAt": "2026-12-12T16:05:08.806Z"
+      "lastOkAt": "2026-12-12T17:05:18.895Z"
     },
     {
       "riotId": "Vi0let#9786",
@@ -55,7 +55,7 @@
       "tdmWins": 125,
       "wins": 133,
       "ok": true,
-      "lastOkAt": "2026-12-12T16:07:18.567Z"
+      "lastOkAt": "2026-12-12T17:07:28.232Z"
     },
     {
       "riotId": "じゃがいも#king",
@@ -73,7 +73,25 @@
       "tdmWins": 118,
       "wins": 120,
       "ok": true,
-      "lastOkAt": "2026-12-12T16:08:18.206Z"
+      "lastOkAt": "2026-12-12T17:08:22.210Z"
+    },
+    {
+      "riotId": "UBT Davstylez#EUW",
+      "name": "UBT Davstylez",
+      "tag": "EUW",
+      "url": "https://tracker.gg/valorant/profile/riot/UBT%20Davstylez%23EUW/overview?platform=pc&playlist=competitive&season=d816f426-48ea-f052-117f-9697a155b319",
+      "puuid": "70ad4015-db8e-50cd-bd62-bad1539ab74a",
+      "avatar": "https://media.valorant-api.com/playercards/3d7e411f-4310-5909-999e-9ab1f8831045/smallart.png",
+      "desde": "2026-11-13T11:45:32.674Z",
+      "baseDm": 46,
+      "baseTdm": 1,
+      "newDm": 27,
+      "newTdm": 19,
+      "dmWins": 73,
+      "tdmWins": 20,
+      "wins": 93,
+      "ok": true,
+      "lastOkAt": "2026-12-12T17:05:29.849Z"
     },
     {
       "riotId": "Deuve#aot",
@@ -86,30 +104,12 @@
       "baseDm": 8,
       "baseTdm": 26,
       "newDm": 5,
-      "newTdm": 53,
+      "newTdm": 54,
       "dmWins": 13,
-      "tdmWins": 79,
-      "wins": 92,
+      "tdmWins": 80,
+      "wins": 93,
       "ok": true,
-      "lastOkAt": "2026-12-12T16:03:00.806Z"
-    },
-    {
-      "riotId": "UBT Davstylez#EUW",
-      "name": "UBT Davstylez",
-      "tag": "EUW",
-      "url": "https://tracker.gg/valorant/profile/riot/UBT%20Davstylez%23EUW/overview?platform=pc&playlist=competitive&season=d816f426-48ea-f052-117f-9697a155b319",
-      "puuid": "70ad4015-db8e-50cd-bd62-bad1539ab74a",
-      "avatar": "https://media.valorant-api.com/playercards/3d7e411f-4310-5909-999e-9ab1f8831045/smallart.png",
-      "desde": "2026-11-13T11:45:32.674Z",
-      "baseDm": 46,
-      "baseTdm": 1,
-      "newDm": 25,
-      "newTdm": 19,
-      "dmWins": 71,
-      "tdmWins": 20,
-      "wins": 91,
-      "ok": true,
-      "lastOkAt": "2026-12-12T16:06:09.168Z"
+      "lastOkAt": "2026-12-12T17:03:10.273Z"
     },
     {
       "riotId": "Meguru Bachira#BLC",
@@ -127,7 +127,7 @@
       "tdmWins": 58,
       "wins": 63,
       "ok": true,
-      "lastOkAt": "2026-12-12T16:07:10.846Z"
+      "lastOkAt": "2026-12-12T17:06:29.255Z"
     },
     {
       "riotId": "Miracle22#2206",
@@ -145,7 +145,7 @@
       "tdmWins": 10,
       "wins": 49,
       "ok": true,
-      "lastOkAt": "2026-12-12T16:09:20.734Z"
+      "lastOkAt": "2026-12-12T17:09:31.824Z"
     },
     {
       "riotId": "ﾒmisaﾒ#メエススイ",
@@ -163,7 +163,7 @@
       "tdmWins": 24,
       "wins": 25,
       "ok": true,
-      "lastOkAt": "2026-12-12T16:04:03.631Z"
+      "lastOkAt": "2026-12-12T17:04:13.483Z"
     },
     {
       "riotId": "Zumito#CHUPO",
@@ -181,7 +181,7 @@
       "tdmWins": 20,
       "wins": 24,
       "ok": true,
-      "lastOkAt": "2026-12-12T16:01:58.406Z"
+      "lastOkAt": "2026-12-12T17:02:06.895Z"
     }
   ]
 }
