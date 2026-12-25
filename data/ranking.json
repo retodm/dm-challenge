@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T22:09:12.660Z",
+  "updatedAt": "2026-12-25T23:10:34.044Z",
   "seasonId": "d816f426-48ea-f052-117f-9697a155b319",
   "retador": null,
   "players": [
@@ -19,7 +19,7 @@
       "tdmWins": 229,
       "wins": 282,
       "ok": true,
-      "lastOkAt": "2026-12-25T22:08:16.212Z"
+      "lastOkAt": "2026-12-25T23:08:54.972Z"
     },
     {
       "riotId": "Huguicius#5613",
@@ -37,7 +37,7 @@
       "tdmWins": 32,
       "wins": 168,
       "ok": true,
-      "lastOkAt": "2026-12-25T22:04:59.410Z"
+      "lastOkAt": "2026-12-25T23:05:25.044Z"
     },
     {
       "riotId": "Deuve#aot",
@@ -55,7 +55,7 @@
       "tdmWins": 122,
       "wins": 136,
       "ok": true,
-      "lastOkAt": "2026-12-25T22:02:51.014Z"
+      "lastOkAt": "2026-12-25T23:03:09.755Z"
     },
     {
       "riotId": "Vi0let#9786",
@@ -73,7 +73,7 @@
       "tdmWins": 125,
       "wins": 133,
       "ok": true,
-      "lastOkAt": "2026-12-25T22:07:04.832Z"
+      "lastOkAt": "2026-12-25T23:07:39.113Z"
     },
     {
       "riotId": "じゃがいも#king",
@@ -91,7 +91,7 @@
       "tdmWins": 119,
       "wins": 121,
       "ok": true,
-      "lastOkAt": "2026-12-25T22:08:05.035Z"
+      "lastOkAt": "2026-12-25T23:08:39.316Z"
     },
     {
       "riotId": "UBT Davstylez#EUW",
@@ -109,7 +109,7 @@
       "tdmWins": 23,
       "wins": 103,
       "ok": true,
-      "lastOkAt": "2026-12-25T22:05:06.641Z"
+      "lastOkAt": "2026-12-25T23:05:37.885Z"
     },
     {
       "riotId": "Meguru Bachira#BLC",
@@ -127,7 +127,7 @@
       "tdmWins": 80,
       "wins": 85,
       "ok": true,
-      "lastOkAt": "2026-12-25T22:06:04.927Z"
+      "lastOkAt": "2026-12-25T23:07:26.413Z"
     },
     {
       "riotId": "Miracle22#2206",
@@ -145,7 +145,7 @@
       "tdmWins": 15,
       "wins": 59,
       "ok": true,
-      "lastOkAt": "2026-12-25T22:09:12.655Z"
+      "lastOkAt": "2026-12-25T23:10:34.040Z"
     },
     {
       "riotId": "Zumito#CHUPO",
@@ -163,7 +163,7 @@
       "tdmWins": 23,
       "wins": 29,
       "ok": true,
-      "lastOkAt": "2026-12-25T22:01:47.758Z"
+      "lastOkAt": "2026-12-25T23:02:01.685Z"
     },
     {
       "riotId": "ﾒmisaﾒ#メエススイ",
@@ -181,7 +181,7 @@
       "tdmWins": 27,
       "wins": 28,
       "ok": true,
-      "lastOkAt": "2026-12-25T22:03:54.362Z"
+      "lastOkAt": "2026-12-25T23:04:17.416Z"
     }
   ]
 }
